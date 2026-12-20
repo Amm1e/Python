@@ -7,3 +7,6 @@ try:
 
 except Exception as e:
     print(f"Error: {e}")
+
+finally :
+    print(" the finally block is running")
