@@ -4,17 +4,17 @@ timeNow =  datetime.now()
 print(timeNow)
 
 dayPhase = timeNow.strftime("%p")
-dayTime = timeNow.strftime("%I")
+dayTime = int(timeNow.strftime("%I"))
 print(dayPhase)
 print(dayTime)
 
 if dayPhase == "AM":
-    if dayTime < "12":
+    if dayTime < 12:
         print("Good Morning!!")
     else:
         print("Good Afternoon!!")
 else:
-    if dayTime < "8":
+    if dayTime < 8:
         print("Good Evening!!")
     else:
         print("Good Night!!")
