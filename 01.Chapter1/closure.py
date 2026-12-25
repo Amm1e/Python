@@ -1,4 +1,5 @@
-#property that the nested function remembers the variable of the outer function even the outer function has stopped executing.
+#property that the nested function remembers the variable of the outer
+# function even the outer function has stopped executing.
 
 def egg():
     color = "brown"
