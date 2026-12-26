@@ -1,0 +1,20 @@
+#Small program to raise an exception
+
+def newException(num:int) -> None:
+    if num > 9:
+        raise ValueError ( " the number should be less than 9")
+    print (f"{num} accepted")
+
+
+num = input("Enter the number: ")
+
+if num.lower() == 'quit':
+    print(" Quitting the program")
+    exit()
+
+try:
+    num = int(num)
+    newException(num)
+except Exception as e:
+    print(f"Input correct number: {type(e).__name__}")
+
